@@ -208,9 +208,9 @@ const AdminLayout = ({ children }) => {
           <div className="flex items-center justify-center h-20 px-6 bg-gradient-to-r from-blue-600 to-blue-700 dark:from-blue-600 dark:to-purple-600">
             <Link to="/" className="text-2xl font-bold text-white flex items-center space-x-2">
               <div className="w-8 h-8 bg-white bg-opacity-20 rounded-lg flex items-center justify-center">
-                <LayoutDashboard className="w-5 h-5" />
+                <MapPin className="w-5 h-5" />
               </div>
-              <span>TravelAdmin</span>
+              <span>TravelHub</span>
             </Link>
           </div>
 
